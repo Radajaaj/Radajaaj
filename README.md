@@ -17,7 +17,7 @@ Sou estudante de Ciência da Computação na UNIOESTE, e no momento atuo como de
 
 
 
-## 🛠️ Ferramentas que já Usei
+## 💡 Ferramentas que já Usei
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
