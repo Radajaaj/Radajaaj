@@ -1,7 +1,7 @@
 <h1 align="center">Olá 👋, me chamo Vitor</h1>
 
 ## 💬 Sobre mim:
-Sou estudante de Ciência da Computação na UNIOESTE, e no momento atuo como desenvolvedor Trainee.
+Sou estudante de Ciência da Computação na UNIOESTE, e no momento atuo como Desenvolvedor Fullstack Trainee.
 
 ## 🛠️ Stack Profissional
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
