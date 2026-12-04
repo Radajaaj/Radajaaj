@@ -1,12 +1,14 @@
 <h1 align="center">Olá 👋, me chamo Vitor</h1>
 
 ## 💬 Sobre mim:
-Sou estudante de Ciência da Computação na UNIOESTE, e no momento atuo como Desenvolvedor Fullstack Trainee.
+Sou estudante de Ciência da Computação na UNIOESTE, e no momento atuo como Analista de Sistemas Júnior.
 
 ## 🛠️ Stack Profissional
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
+![ADVPL](https://img.shields.io/badge/ADVPL-005B96?style=for-the-badge&logo=data:image/svg+xml;base64,SEU_CODIGO_BASE64_AQUI)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
@@ -22,7 +24,6 @@ Sou estudante de Ciência da Computação na UNIOESTE, e no momento atuo como De
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Liquibase](https://img.shields.io/badge/Liquibase-CC0000?style=for-the-badge&logo=liquibase&logoColor=white)
